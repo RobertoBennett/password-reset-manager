@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Password Reset Link Expiry Manager
  * Description: Управляет сроком действия ссылок восстановления пароля и добавляет предупреждения в письма
- * Plugin URI: https://yoursite.com/
+ * Plugin URI: https://github.com/RobertoBennett/password-reset-manager
  * Version: 1.1
  * Author: Robert Bennett
  * Text Domain: Password Reset Link Expiry Manager
@@ -305,4 +305,5 @@ add_action('retrieve_password_key', function($user_login, $key) {
     if ($user) {
         update_user_meta($user->ID, '_password_reset_key_created', time());
     }
+
 }, 10, 2);
